@@ -36,7 +36,7 @@ test ('Parametrized methods @smoke', async ({page}) => {
 })  
 
 
-test.only ('testing with argos CI', async ({page}) => {
+test.only ('testing with argos CI test', async ({page}) => {
     const pm = new PageManager(page)                     
     await pm.navigateTo().formLayoutsPage()                                  
     await pm.navigateTo().datepickerPage()                                                                     
