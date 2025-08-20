@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4688","Navigate to form page @smoke @regression","chromium","Wed Aug 20 12:11:26 WEST 2025","passed","Wed Aug 20 12:11:30 WEST 2025","","usePageObjects.spec.ts","",""
